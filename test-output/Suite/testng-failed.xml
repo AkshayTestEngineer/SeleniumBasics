@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <test thread-count="5" name="demoqa(failed)">
+    <classes>
+      <class name="com.demoqa.frames">
+        <methods>
+          <include name="afterMethod"/>
+          <include name="beforeMethod"/>
+          <include name="f"/>
+        </methods>
+      </class> <!-- com.demoqa.frames -->
+      <class name="com.demoqa.dynamicWebElements">
+        <methods>
+          <include name="beforeMethod"/>
+          <include name="f"/>
+          <include name="afterMethod"/>
+        </methods>
+      </class> <!-- com.demoqa.dynamicWebElements -->
+      <class name="com.demoqa.windowHandling">
+        <methods>
+          <include name="f"/>
+          <include name="beforeMethod"/>
+          <include name="afterMethod"/>
+        </methods>
+      </class> <!-- com.demoqa.windowHandling -->
+    </classes>
+  </test> <!-- demoqa(failed) -->
+  <test thread-count="5" name="playground(failed)">
+    <classes>
+      <class name="com.playground.LoginTests">
+        <methods>
+          <include name="afterMethod"/>
+          <include name="test"/>
+          <include name="beforeMethod"/>
+        </methods>
+      </class> <!-- com.playground.LoginTests -->
+    </classes>
+  </test> <!-- playground(failed) -->
+</suite> <!-- Failed suite [Suite] -->

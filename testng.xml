@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="5" name="demoqa">
+  	<parameter name="url" value="https://demoqa.com/"/>
+    <classes>
+      <class name="com.demoqa.screenshot"/>
+      <class name="com.demoqa.windowHandling"/>
+      <class name="com.demoqa.webTable"/>
+      <class name="com.demoqa.excelHandling"/>
+      <class name="com.demoqa.dragAndDrop"/>
+      <class name="com.demoqa.dynamicWebElements"/>
+      <class name="com.demoqa.frames"/>
+    </classes>
+  </test> <!-- Test -->
+  
+  <test thread-count="5" name="playground">
+    <classes>
+      <class name="com.playground.Demo01_TestNGClass"/>
+      <class name="com.playground.LoginTests"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
