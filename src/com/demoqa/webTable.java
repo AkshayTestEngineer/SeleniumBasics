@@ -18,7 +18,7 @@ public class webTable {
 	//Creating the reference for WebDriver interface.
 	WebDriver driver;
 	String url;
-
+	
   @Test
   public void f() throws InterruptedException {
 	  driver.findElement(By.xpath("(//div[@class='card mt-4 top-card']//div[@class='avatar mx-auto white'])[1]")).click();

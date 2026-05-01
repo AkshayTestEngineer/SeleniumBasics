@@ -1,32 +1,101 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-19T18:56:32 IST" name="Default suite" finished-at="2026-04-19T18:56:49 IST" duration-ms="16805">
+  <suite started-at="2026-04-28T20:24:27 IST" name="Command line suite" finished-at="2026-04-28T20:25:17 IST" duration-ms="50360">
     <groups>
     </groups>
-    <test started-at="2026-04-19T18:56:32 IST" name="Default test" finished-at="2026-04-19T18:56:49 IST" duration-ms="16805">
-      <class name="com.playground.brokenLinks">
-        <test-method is-config="true" signature="beforeMethod(java.lang.String)[pri:0, instance:com.playground.brokenLinks@5b12b668]" started-at="2026-04-19T18:56:32 IST" name="beforeMethod" finished-at="2026-04-19T18:56:35 IST" duration-ms="2259" status="PASS">
+    <test started-at="2026-04-28T20:24:27 IST" name="Command line test" finished-at="2026-04-28T20:25:17 IST" duration-ms="50360">
+      <class name="com.automationExercise.Login_TestNGAnnotations">
+        <test-method is-config="true" signature="beforeTest(java.lang.String,java.lang.String)[pri:0, instance:com.automationExercise.Login_TestNGAnnotations@704921a5]" started-at="2026-04-28T20:24:27 IST" name="beforeTest" finished-at="2026-04-28T20:24:34 IST" duration-ms="6680" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[https://www.qaplayground.com/]]>
+                <![CDATA[Chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[https://automationexercise.com/]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- beforeMethod -->
-        <test-method signature="test()[pri:0, instance:com.playground.brokenLinks@5b12b668]" started-at="2026-04-19T18:56:35 IST" name="test" finished-at="2026-04-19T18:56:48 IST" duration-ms="13456" status="PASS">
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="navigateToSignUpPage()[pri:0, instance:com.automationExercise.Login_TestNGAnnotations@704921a5]" started-at="2026-04-28T20:24:34 IST" name="navigateToSignUpPage" finished-at="2026-04-28T20:24:37 IST" duration-ms="2888" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- test -->
-        <test-method is-config="true" signature="afterMethod()[pri:0, instance:com.playground.brokenLinks@5b12b668]" started-at="2026-04-19T18:56:48 IST" name="afterMethod" finished-at="2026-04-19T18:56:49 IST" duration-ms="1060" status="PASS">
+        </test-method> <!-- navigateToSignUpPage -->
+        <test-method signature="f(java.lang.String,java.lang.String)[pri:0, instance:com.automationExercise.Login_TestNGAnnotations@704921a5]" started-at="2026-04-28T20:24:37 IST" name="f" data-provider="getData" finished-at="2026-04-28T20:24:41 IST" duration-ms="4831" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[akshay@example.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Akshay@123]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- afterMethod -->
-      </class> <!-- com.playground.brokenLinks -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- f -->
+        <test-method signature="f(java.lang.String,java.lang.String)[pri:0, instance:com.automationExercise.Login_TestNGAnnotations@704921a5]" started-at="2026-04-28T20:24:41 IST" name="f" data-provider="getData" finished-at="2026-04-28T20:24:53 IST" duration-ms="11030" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[akshay@example.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Akshay@7464]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+        <test-method signature="f(java.lang.String,java.lang.String)[pri:0, instance:com.automationExercise.Login_TestNGAnnotations@704921a5]" started-at="2026-04-28T20:24:53 IST" name="f" data-provider="getData" finished-at="2026-04-28T20:25:05 IST" duration-ms="12361" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[akshay@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Akshay@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+        <test-method signature="f(java.lang.String,java.lang.String)[pri:0, instance:com.automationExercise.Login_TestNGAnnotations@704921a5]" started-at="2026-04-28T20:25:05 IST" name="f" data-provider="getData" finished-at="2026-04-28T20:25:17 IST" duration-ms="12517" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[akshay@exam.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Akshay@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:com.automationExercise.Login_TestNGAnnotations@704921a5]" started-at="2026-04-28T20:25:18 IST" name="afterSuite" finished-at="2026-04-28T20:25:18 IST" duration-ms="327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- com.automationExercise.Login_TestNGAnnotations -->
+    </test> <!-- Command line test -->
+  </suite> <!-- Command line suite -->
 </testng-results>

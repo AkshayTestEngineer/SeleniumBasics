@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <suite name="Suite">
+
   <test thread-count="5" name="demoqa">
+  	<parameter name="browserName" value="Chrome"/>
   	<parameter name="url" value="https://demoqa.com/"/>
     <classes>
       <class name="com.demoqa.screenshot"/>
@@ -12,11 +14,19 @@
       <class name="com.demoqa.frames"/>
     </classes>
   </test> <!-- Test -->
-  
+
   <test thread-count="5" name="playground">
     <classes>
       <class name="com.playground.Demo01_TestNGClass"/>
       <class name="com.playground.LoginTests"/>
+    </classes>
+  </test> <!-- Test -->
+
+  <test thread-count="5" name="automationExercise">
+  	<parameter name="browsername" value="Edge"/>
+  	<parameter name="url" value="https://automationexercise.com/"/>
+    <classes>
+      <class name="com.automationExercise.Login_TestNGAnnotations"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
